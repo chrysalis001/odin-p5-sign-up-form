@@ -10,7 +10,8 @@
 
 body {
     display: flex;
-    height: 100vh;
+    min-height: 100vh;
+    margin: 0px;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
@@ -18,7 +19,7 @@ a {
     color: inherit;
 }
 
-:user-invalid {
+input:user-invalid {
     outline: none;
     border-color: rgb(255, 100, 100);
     border-radius: 4px;
@@ -71,11 +72,13 @@ input:focus {
     color: ivory;
 }
 
+.footer {
+    margin-bottom: 16px;
+}
 .copyright {
     text-align: center;
     color: lightgray;
     font-size: 0.75em;
-
 }
 
 .pane.right {
