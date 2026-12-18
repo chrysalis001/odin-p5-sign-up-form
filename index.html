@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="pane left">
+        <div class="overlay">
+            <div class="logo-container">
+                <img src="logo.svg" alt="logo image of rudder wheel">
+            </div>
+            <div class="name">Tallship</div>
+        </div>
+        <div class="footer">
+            <div class="copyright">Photo by <a href="https://unsplash.com/@joseportiz?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Jose P. Ortiz</a> on <a href="https://unsplash.com/photos/a-majestic-tall-ship-sailing-on-the-ocean-w_JYc7UGxqA?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></div>
+            <div class="copyright"><a href="https://unsplash.com/illustrations/ship-wheel-on-white-background--LFFXQgbg40?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Illustration</a> by <a href="https://unsplash.com/@publicdomainvectors/illustrations?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Public domain vectors</a> on <a href="https://unsplash.com/illustrations?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></div>
+        </div>
+    </div>
+    <div class="pane right">
+        <div class="section top">
+            <div class="textbox">
+                <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.<br>Sign up <em>now</em> to get started.</p>
+                <p>You <em>know</em> you want to.</p>
+            </div>
+        </div>
+        <div class="section middle">
+            <div class="heading">
+                <p class="encouragement">Let's do this!</p>
+                <p class="required-alert"> *required </p>
+            </div>
+            <form id="form" action="example.path" method="get">
+                <div class="first-row">
+                    <div class="form-group">
+                        <label for="first-name">FIRST NAME*</label>
+                        <input type="text" id="first-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">LAST NAME*</label>
+                        <input type="text" id="last-name" required>
+                    </div>
+                </div>
+                <div class="second-row">
+                    <div class="form-group">
+                        <label for="email">EMAIL*</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone-number">PHONE NUMBER</label>
+                        <input type="tel" id="phone-number">
+                    </div>
+                </div>
+                <div class="third-row">
+                    <div class="form-group">
+                        <label for="password">PASSWORD*</label>
+                        <input type="password" id="password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm">CONFIRM PASSWORD*</label>
+                        <input type="password" id="confirm" required>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="section bottom">
+            <button class="submit" type="submit" form="form">Create Account</button>
+            <div class="sign-in">Already have an account? <a href="example.path">Log In</a></div>
+        </div>
+    </div>
+</body>
+</html>
